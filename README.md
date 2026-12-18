@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://satishkanzariya-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://satishkanzariya-dev.github.io/resume/"><img src="https://img.shields.io/badge/Resume-View-238636?style=for-the-badge" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/kanzariya-satish"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
